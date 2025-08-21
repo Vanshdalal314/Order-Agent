@@ -10,7 +10,7 @@ from typing import Any, Dict, List, Optional
 # ==============================
 # CONFIG
 # ==============================
-genai.configure(api_key="AIzaSyB-j0TKOC8ORqxuy1pPIITVCZZ6IUgzqVs")
+genai.configure(api_key="")
 MODEL = "gemini-2.5-flash"   # or "gemini-1.5-pro"
 
 # ==============================
